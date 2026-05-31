@@ -1,0 +1,10 @@
+{
+  "name": "Flutter Banco Digital Workspace",
+  "description": "Banco Digital em Flutter com simulador interativo, código-fonte e compilador de APK release otimizado",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
